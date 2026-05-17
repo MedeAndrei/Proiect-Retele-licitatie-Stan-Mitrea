@@ -1,4 +1,7 @@
-node_modules/
-npm-debug.log
+*.class
+out/
+target/
+.idea/
+.vscode/
 .DS_Store
 .env
