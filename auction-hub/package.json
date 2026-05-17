@@ -1,0 +1,10 @@
+{
+  "name": "auction-hub-rc",
+  "version": "1.0.0",
+  "description": "Server TCP pentru licitatii - proiect Retele de Calculatoare",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "license": "UNLICENSED"
+}

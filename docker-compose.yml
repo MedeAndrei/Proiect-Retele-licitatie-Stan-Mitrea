@@ -1,0 +1,20 @@
+services:
+  hub:
+    build: ./auction-hub
+    container_name: rc_licitatie_hub
+    environment:
+      PORT: 7070
+      AUCTION_SECONDS: ${AUCTION_SECONDS:-30}
+    ports:
+      - "7070:7070"
+
+  bidder:
+    build: ./bid-console
+    stdin_open: true
+    tty: true
+    depends_on:
+      - hub
+    environment:
+      SERVER_HOST: hub
+      SERVER_PORT: 7070
+      CLIENT_NAME: ${CLIENT_NAME:-}

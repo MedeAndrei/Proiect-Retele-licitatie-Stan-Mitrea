@@ -1,0 +1,10 @@
+{
+  "name": "bid-console-rc",
+  "version": "1.0.0",
+  "description": "Client TCP in consola pentru licitatii",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "license": "UNLICENSED"
+}
